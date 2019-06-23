@@ -11,7 +11,7 @@
 
 2. Install Anaconda
 
-`sudo bash ./Anaconda3-2019.03-Linux-x86_64.sh`
+`bash ./Anaconda3-2019.03-Linux-x86_64.sh`
 
 3.  Create conda virtual environment (TF is installed in virual environment and not system-wide)
 
