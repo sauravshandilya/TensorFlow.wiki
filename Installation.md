@@ -28,6 +28,7 @@ export PATH=~/anaconda3/bin:$PATH
 5. Download TF for environment
 
 `pip install --upgrade tensorflow`
+`pip install tensorflow-gpu`
 
 
 
