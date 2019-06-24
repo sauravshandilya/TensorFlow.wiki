@@ -31,7 +31,7 @@ export PATH=~/anaconda3/bin:$PATH
 `pip install tensorflow-gpu`
 
 
-
+6. Start python and import tensorflow
 
 
 ## Reference
