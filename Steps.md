@@ -12,4 +12,5 @@ Download tensorflow model from github
 
 [Tensor Flow models folder](https://github.com/tensorflow/models)
 
+[Tensor Flow pre-trained object detection models]
 4. 
